@@ -7,6 +7,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+
 <%@include file="All_Component/AllCss.jsp"%>
 <style type="text/css">
 .back-img{
@@ -21,6 +22,7 @@
 <title>Insert title here</title>
 </head>
 <body>
+<!-- Updated -->
 <%@include file="All_Component/AllNavbar.jsp"%>
 
 <div class="container-fluid back-img">
